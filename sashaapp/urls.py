@@ -1,12 +1,11 @@
 from django.urls import path
-from sashaapp import views
-urlpatterns=[
-    path('',views.home,name='my_home'),
-    path('about/',views.about,name='my_about'),
-    path('contact/',views.contact,name='my_contact'),
-    
 
+from . import views
 
+app_name = "sashaapp"
 
-    
+urlpatterns = [
+    path("", views.home, name="my_home"),
+    path("about/", views.about, name="my_about"),
+    path("contact/", views.contact, name="my_contact"),
 ]
